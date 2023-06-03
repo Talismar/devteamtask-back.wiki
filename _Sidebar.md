@@ -1,8 +1,8 @@
 # Menu
 * [Home][home]
-* [Technical documentation][techdocs]
+* [Diagrama de casos de uso][use-case]
 * [User manual][usermanual]
 
-[home]: https://github.com/devteamtask-back/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[home]: https://github.com/devteamtask-back/wiki
+[use-case]: https://github.com/devteamtask-back/wiki/Diagrama-de-casos-de-uso
 [usermanual]: https://github.com/myproject/wiki/User-manual
