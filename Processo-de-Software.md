@@ -25,5 +25,8 @@ Jira Software
 
 1. Modelagem do sistema e criação do Figma
 
-
+- Fazer o levantamento de requisitos da aplicação
+- Fazer o modelo logico da aplicação
+- Fazer o diagrama de casos de uso
+- Fazer os 
 
